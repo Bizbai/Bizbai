@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sara
 
-<!--
-**Bizbai/Bizbai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a finance professional with a strong interest in AI, automation, and business tools.
 
-Here are some ideas to get you started:
+I use GitHub as a practical tool to support the development and organization of chatbot and automation projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’ve worked on
+- Built and tested chatbot flows for business use cases
+- Explored AI tools for automation and productivity
+- Used Flowise and related tools to prototype conversational experiences
+
+## Website
+[bizbai.pt](https://bizbai.pt)
